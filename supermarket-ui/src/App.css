@@ -1,0 +1,81 @@
+#root {
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .bill-print,
+  .bill-print * {
+    visibility: visible;
+  }
+
+  .bill-print {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+}
+.billing-container {
+  display: flex;
+  gap: 30px;
+  height: calc(100vh - 80px); /* full screen minus navbar */
+  padding: 20px;
+}
+
+/* Products area */
+.products-section {
+  width: 50%;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  padding: 15px;
+}
+
+/* Cart area */
+.cart-section {
+  width: 50%;
+  overflow-y: auto;   /* 👈 THIS IS KEY */
+  border: 1px solid #ddd;
+  padding: 15px;
+  background: #fafafa;
+}
